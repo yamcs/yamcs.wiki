@@ -1,12 +1,36 @@
 ###How to run Yamcs from the development environment
 
-Prerequisites:
-* install jdk at least version 7
-* install maven
-* install tokyocabinets (soon to be replaced by rocksdb)
+#### Prerequisites:
+* install git; on ubuntu:
 
+> apt-get install git
 
+* install jdk at least version 7; on Ubuntu:
 
+> apt-get install openjdk-7-jdk
+
+* install maven; on Ubuntu:
+
+>apt-get install maven
+
+* install tokyocabinets (soon to be replaced by rocksdb):
+
+> apt-get install libtokyocabinet-dev
+
+* install java bindings for tokyocabinet; on Ubuntu:
+
+> wget wget http://fallabs.com/tokyocabinet/javapkg/tokyocabinet-java-1.24.tar.gz
+
+> tar xzvf tokyocabinet-java-1.24.tar.gz
+
+> cd tokyocabinet-java-1.24
+> export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64
+
+> make
+
+> sudo make install
+
+#### Download and compile Yamcs
 1. clone the repository:
 > git clone https://github.com/yamcs/yamcs.git
 
@@ -16,9 +40,15 @@ Prerequisites:
 3. there is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
 > sh make-live-devel.sh
 
-4. cd live
+#### Run Yamcs
 
-5. bin/yamcs-server.sh
+1. cd live
+
+2. Yamcs needs to have write access to /storage directory. It uses that for hornetq paging and also for archive. If you want to use a different directory, please change it in these two files:
+ - etc/hornetq-configuration.xml 
+ -  etc/yamcs.yaml
+
+3. bin/yamcs-server.sh
 
 You should get something like:
 >Feb 20 17:17:40.661 [1] org.yamcs.HornetQAuthManager start WARNING:LDAP disabled, all connections are allowed and have full permissions.
