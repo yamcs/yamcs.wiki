@@ -1,7 +1,7 @@
 ###How to run Yamcs from the development environment
 
 #### Prerequisites:
-* install git; on ubuntu:
+* install git; on Ubuntu:
 
 > apt-get install git
 
@@ -13,7 +13,7 @@
 
 >apt-get install maven
 
-* install tokyocabinets (soon to be replaced by rocksdb):
+* install tokyocabinets (soon to be replaced by rocksdb); On Ubuntu:
 
 > apt-get install libtokyocabinet-dev
 
