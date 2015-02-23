@@ -24,6 +24,7 @@
 > tar xzvf tokyocabinet-java-1.24.tar.gz
 
 > cd tokyocabinet-java-1.24
+
 > export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64
 
 > make
