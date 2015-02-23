@@ -19,7 +19,7 @@
 
 * install java bindings for tokyocabinet; on Ubuntu:
 
-> wget wget http://fallabs.com/tokyocabinet/javapkg/tokyocabinet-java-1.24.tar.gz
+> wget http://fallabs.com/tokyocabinet/javapkg/tokyocabinet-java-1.24.tar.gz
 
 > tar xzvf tokyocabinet-java-1.24.tar.gz
 
