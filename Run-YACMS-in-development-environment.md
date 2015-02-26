@@ -1,5 +1,3 @@
-###How to run Yamcs from the development environment
-
 #### Prerequisites:
 * install git; on Ubuntu:
 
