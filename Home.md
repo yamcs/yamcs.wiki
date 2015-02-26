@@ -1,6 +1,6 @@
 Welcome to the YAMCS Wiki!
 
-The Wiki is being written in parallel with the on-going further developments, so please be patient and visit this page regularly to see updates.
+The Wiki is being written in parallel with the further software development, so please be patient and visit this page regularly to see updates.
 
 Content:
 
