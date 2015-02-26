@@ -1,0 +1,65 @@
+###How to run Yamcs from the development environment
+
+#### Prerequisites:
+* install git; on Ubuntu:
+
+> apt-get install git
+
+* install jdk at least version 7; on Ubuntu:
+
+> apt-get install openjdk-7-jdk
+
+* install maven; on Ubuntu:
+
+>apt-get install maven
+
+* install tokyocabinets (soon to be replaced by rocksdb); On Ubuntu:
+
+> apt-get install libtokyocabinet-dev
+
+* install java bindings for tokyocabinet; on Ubuntu:
+
+> wget http://fallabs.com/tokyocabinet/javapkg/tokyocabinet-java-1.24.tar.gz
+
+> tar xzvf tokyocabinet-java-1.24.tar.gz
+
+> cd tokyocabinet-java-1.24
+
+> export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64
+
+> make
+
+> sudo make install
+
+#### Download and compile Yamcs
+1. clone the repository:
+> git clone https://github.com/yamcs/yamcs.git
+
+2. compile and install jars in your maven repository:
+> mvn compile install -Dmaven.test.skip=true
+
+3. there is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
+> sh make-live-devel.sh
+
+#### Run Yamcs
+
+1. cd live
+
+2. Yamcs needs to have write access to /storage directory. It uses that for hornetq paging and also for archive. If you want to use a different directory, please change it in these two files:
+ - etc/hornetq-configuration.xml 
+ -  etc/yamcs.yaml
+
+3. bin/yamcs-server.sh
+
+You should get something like:
+>Feb 20 17:17:40.661 [1] org.yamcs.HornetQAuthManager start WARNING:LDAP disabled, all connections are allowed and have full permissions.
+
+>yamcsstartup success
+
+You can now run also yamcs-monitor
+
+>bin/yamcs-monitor.sh
+
+and connect to yamcs at localhost:5445, using File -> Connect to Yamcs
+
+The steps above have configured a yamcs with a "testint" instance and refmdb database. This configuration is not very useful to demonstrate anything of yamcs. We are currently working to establish a basic simulator that can be used for demonstrating basic features.
