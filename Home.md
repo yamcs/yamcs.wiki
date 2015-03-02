@@ -4,4 +4,7 @@ The Wiki is being written in parallel with the further software development, so 
 
 Content:
 
-[Run YACMS in development environment](https://github.com/yamcs/yamcs/wiki/Run-YACMS-in-development-environment)
+[[Run YACMS in development environment|Run-YACMS-in-development-environment]]
+
+
+[[Yamcs development directions]]
