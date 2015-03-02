@@ -23,9 +23,9 @@
 10. Add support for a "big data" database such as HBase.
 
 11. XTCE  Definition:
-- Improve array support (I think that's a separate concept than repeats in XTCE)
-- Use a custom parser for interpreting arbitrarily nested conditions throughout the spreadsheet XTCE definition
-- Context-specific calibrators (not sure how useful, is included in the new PUS standard).
+ - Improve array support (I think that's a separate concept than repeats in XTCE)
+ - Use a custom parser for interpreting arbitrarily nested conditions throughout the spreadsheet XTCE definition
+ - Context-specific calibrators (not sure how useful, is included in the new PUS standard).
 
 ### More stuff from Fabian
 
