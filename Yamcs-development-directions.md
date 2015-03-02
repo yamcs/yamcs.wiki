@@ -1,6 +1,6 @@
 ### Main development directions
 
-1. Integration with CSS BOY (and removal of dependencies of non open-source tools such as USS and MCSTools)
+1. Integration with CSS BOY for basic monitoring and commanding (and removal of dependencies of non open-source tools such as USS and MCSTools)
   - integration TM for already implemented
   - integration for TC on-going
 
