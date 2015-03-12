@@ -71,10 +71,21 @@ https://github.com/yamcs/yamcs-studio/releases
 1. Run yamcs-studio
 >./yamcs-studio
 
-2. Edit preferences
+2. Select as workspace a new non-existing directory 
+
+3. Delete the default created project CSS
+
+4. Select File->Import, then General -> Existing Projects into Workspace and then select the directory from git yamcs-simulation/yamcs-studio-workspace
+
+5. Select the two projects BOY Examples and Simulator for import.
+
+6. Edit preferences
 CSS Applications -> Yamcs 
 select hostname = the hostname or IP of the server running the yamcs server if different than localhost. 
+
 **After changing the connection properties, the yamcs-studio has to be restarted (bug to be fixed soon) **
 
+6. Double click Simulator-> TMPara -> FlightData.opi
+The displays should be open and show data.
 I
 
