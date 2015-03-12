@@ -38,9 +38,13 @@
 
 3. there is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
 > sh make-live-devel.sh
+#### Run the simulator
+1. cd live
+
+2. bin/simulator.sh
 
 #### Run Yamcs
-
+In another terminal:
 1. cd live
 
 2. Yamcs needs to have write access to /storage directory. It uses that for hornetq paging and also for archive. If you want to use a different directory, please change it in these two files:
@@ -58,6 +62,19 @@ You can now run also yamcs-monitor
 
 >bin/yamcs-monitor.sh
 
-and connect to yamcs at localhost:5445, using File -> Connect to Yamcs
+and connect to yamcs at <hostname>:5445, using File -> Connect to Yamcs
 
-The steps above have configured a yamcs with a "testint" instance and refmdb database. This configuration is not very useful to demonstrate anything of yamcs. We are currently working to establish a basic simulator that can be used for demonstrating basic features.
+#### Run Yamcs-Studio
+Assuming you have downloaded and unzipped the yamcs studio from 
+https://github.com/yamcs/yamcs-studio/releases
+
+1. Run yamcs-studio
+>./yamcs-studio
+
+2. Edit preferences
+CSS Applications -> Yamcs 
+select hostname = the hostname or IP of the server running the yamcs server if different than localhost. 
+**After changing the connection properties, the yamcs-studio has to be restarted (bug to be fixed soon) **
+
+I
+
