@@ -21,3 +21,6 @@ Yamcs uses an embedded key-value database for storing all the received TM and se
 
 
 [[Yamcs development directions]]
+
+
+[[REST API]]
