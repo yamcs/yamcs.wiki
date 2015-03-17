@@ -1,3 +1,5 @@
+If you have problems following the procedure below, see [[Known problems and Solutions]].
+
 #### Prerequisites:
 * install git; on Ubuntu:
 
@@ -87,5 +89,5 @@ select hostname = the hostname or IP of the server running the yamcs server if d
 
 6. Double click Simulator-> TMPara -> FlightData.opi
 The displays should be open and show data.
-I
+
 
