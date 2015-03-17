@@ -1,10 +1,10 @@
-Yamcs provides a RESTful web service allowing remote tools to integrate with a growing set of internals.
+Yamcs provides a RESTful web service allowing remote tools to interface with a growing set of internals.
 
 All operations accept and deliver both JSON and Protobuf. The `.proto` files that define the contract of the REST endpoint are included in the yamcs source code. Using the `protoc` compiler, clients can easily generate serialization code for Java, Python or C++.
 
 ## Configuration
 
-In `yamcs.yaml` define the exposed port. Traffic on this port is multiplexed with other web tools such as the web socket API and the web displays.
+In `yamcs.yaml` define the exposed port. Traffic on this port is multiplexed with other web tools such as the [[WebSocket API]] and the web displays.
 ```yaml
     webPort: 8090
 ```
@@ -12,7 +12,7 @@ In `yamcs.yaml` define the exposed port. Traffic on this port is multiplexed wit
 In `yamcs.(instance).yaml` activate the `YamcsWebService`.
 ```yaml
     services:
-      [...]
+      - [...]
       - org.yamcs.web.YamcsWebService
 ```
 
@@ -23,7 +23,7 @@ All operations documented below assume the default _simulator_ instance. They al
 ### List Parameters `/mdb/parameters`
 Retrieve all parameter aliases under any namespace:
 ```
-curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty=true
+curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty
 ```
 ```json
 {
@@ -39,9 +39,9 @@ curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty=true
 
 Retrieve all parameter aliases for specific namespaces:
 ```
-curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty=true -d '{
+curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty -d '{
   "namespaces": ["MDB:OPS Name"]
-}''
+}'
 ```
 ```json
 {
@@ -55,7 +55,7 @@ curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty=true -d '{
 ### Dump the Mission Database `/mdb/dump`
 Return the entire dump of the mission database. This is a very bad method which we would like to make more RESTful and explorable in the future, but for now it returns a java-serialized dump of `org.yamcs.xtce.XtceDb` for the specified yamcs instance. You'll need a dependency on yamcs-xtce to interpret this dump.
 ```
-curl -XGET http://localhost:8090/simulator/api/mdb/dump?pretty=true
+curl -XGET http://localhost:8090/simulator/api/mdb/dump?pretty
 ```
 ```json
 {
@@ -66,7 +66,7 @@ curl -XGET http://localhost:8090/simulator/api/mdb/dump?pretty=true
 ### Validate a command `/mdb/commanding/validate`
 Empty response means the command was successfully validated.
 ```
-curl -XGET http://localhost:8090/simulator/api/commanding/validate?pretty=true -d '
+curl -XGET http://localhost:8090/simulator/api/commanding/validate?pretty -d '
   {
     "commands": [
       {
@@ -88,7 +88,7 @@ curl -XGET http://localhost:8090/simulator/api/commanding/validate?pretty=true -
 ### Send a command `mdb/commanding/send`
 Will perform validation first, and if successful will queue the command for further dispatching. As soon as it's queued, you get back an empty JSON object `{}`. Clients are required to specify a unique `sequenceNumber` for every command. The unicity is not currently enforced by the server, since it's basically there to help the client, and not necessarily the server.
 ```
-curl -XPOST http://localhost:8090/simulator/api/commanding/validate?pretty=true -d '
+curl -XPOST http://localhost:8090/simulator/api/commanding/validate?pretty -d '
   {
     "commands": [
       {
@@ -101,7 +101,7 @@ curl -XPOST http://localhost:8090/simulator/api/commanding/validate?pretty=true 
 ```
 
 ### Dump data (Parameters, Packets, Processed Parameters, Events, Command History) from the archive `mdb/archive`
-This is the trickiest operation of all, since we use HTTP 1.1 chunked encoding for the response. Since we don't know upfront how big the set of requested data might actually be (it could be multiple gigabytes), packets are sent chunk by chunk in one long response. It is up to the client to decide whether to wait for all the chunks to arrive, or whether to be clever and do something useful with separate chunks. The `.proto` description contains the description for one chunk, not for the combined result.
+This is the trickiest operation of all, since we use HTTP 1.1 chunked encoding for the response. The server doesn't know upfront how big the set of requested data might actually be (it could be multiple gigabytes). Packets are sent chunk by chunk in one long response. It is up to the client to decide whether to wait for all the chunks to arrive, or whether to be clever and do something useful with separate chunks. The `.proto` description contains the description for one chunk, not for the combined result.
 
 The start and stop time that are currently required need to be encoded in Yamcs internal time. The `TimeEncoding` helper class in yamcs-api can help with that. We might provide options in the future to specify a different supported time format, but for now you need to rely on yamcs-api.
 
