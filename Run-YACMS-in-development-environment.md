@@ -27,6 +27,8 @@ If you have problems following the procedure below, see [[Known problems and Sol
 
 > export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64
 
+> ./configure
+
 > make
 
 > sudo make install
