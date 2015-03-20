@@ -3,19 +3,19 @@ If you have problems following the procedure below, see [[Known problems and Sol
 #### Prerequisites:
 * install git; on Ubuntu:
 
-> apt-get install git
+> sudo apt-get install git
 
 * install jdk at least version 7; on Ubuntu:
 
-> apt-get install openjdk-7-jdk
+> sudo apt-get install openjdk-7-jdk
 
 * install maven; on Ubuntu:
 
->apt-get install maven
+> sudo apt-get install maven
 
 * install tokyocabinets (soon to be replaced by rocksdb); On Ubuntu:
 
-> apt-get install libtokyocabinet-dev
+> sudo apt-get install libtokyocabinet-dev
 
 * install java bindings for tokyocabinet; on Ubuntu:
 
