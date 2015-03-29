@@ -126,6 +126,6 @@ When an exception is caught while handling a REST request, the server will try t
   }
 }
 ```
-This is no longer included in the `.proto` definition of every response-message. Clients of the REST API should just check on whether the status code is not `200 OK` and if not, deserialize the response as a `RestExceptionMessage` instead.
+Clients of the REST API should check on whether the status code is `200 OK`, and if not, deserialize the response as a `RestExceptionMessage` instead.
 
 Note that the exception handling still requires more thoughtwork in terms of when we return an applicative exception as part of a 200 response, and when we return an actual exception.
