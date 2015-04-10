@@ -70,7 +70,7 @@ and connect to yamcs at <hostname>:5445, using File -> Connect to Yamcs
 
 #### Run Yamcs-Studio
 
-Prerequist: Java 8
+Prerequisite: Java 8
 
 Assuming you have downloaded and unzipped the yamcs studio from 
 https://github.com/yamcs/yamcs-studio/releases
@@ -94,5 +94,4 @@ select hostname = the hostname or IP of the server running the yamcs server if d
 
 6. Double click Simulator-> TMPara -> FlightData.opi
 The displays should be open and show data.
-
 
