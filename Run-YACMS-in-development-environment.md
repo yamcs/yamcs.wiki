@@ -69,6 +69,9 @@ You can now run also yamcs-monitor
 and connect to yamcs at <hostname>:5445, using File -> Connect to Yamcs
 
 #### Run Yamcs-Studio
+
+Prerequist: Java 8
+
 Assuming you have downloaded and unzipped the yamcs studio from 
 https://github.com/yamcs/yamcs-studio/releases
 
