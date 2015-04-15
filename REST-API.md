@@ -21,7 +21,9 @@ In `yamcs.(instance).yaml` activate the `YamcsWebService`.
 All operations documented below assume the default _simulator_ instance. They also assume that the client is sending and asking JSON messages. However, the server is also capable of reading and writing binary data using Google Protocol Buffers. If -as a client- you are sending in the Protobuf wire format, change the HTTP `Content-Type` header to `application/octet-stream`. If you also want the server to respond with Protobuf messages, set the HTTP `Accept` header to `application/octet-stream`.
 
 [[REST API: commanding]]
-
+[[REST API: parameter]]
+[[REST API: mdb]]
+[[REST API: archive]]
 
 
 ## Error Handling
