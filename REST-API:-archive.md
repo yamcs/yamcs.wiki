@@ -1,4 +1,4 @@
-### Dump data (Parameters, Packets, Processed Parameters, Events, Command History) from the archive `mdb/archive`
+### Dump data (Parameters, Packets, Processed Parameters, Events, Command History) from the archive `api/archive`
 This is the trickiest operation of all, since we use HTTP 1.1 chunked encoding for the response. The server doesn't know upfront how big the set of requested data might actually be (it could be multiple gigabytes). Packets are sent chunk by chunk in one long response. It is up to the client to decide whether to wait for all the chunks to arrive, or whether to be clever and do something useful with separate chunks. The `.proto` description contains the description for one chunk, not for the combined result.
 
 The start and stop time that are currently required need to be encoded in Yamcs internal time. The `TimeEncoding` helper class in yamcs-api can help with that. We might provide options in the future to specify a different supported time format, but for now you need to rely on yamcs-api.
