@@ -23,7 +23,7 @@ curl -XGET http://localhost:8090/simulator/api/commanding/validate?pretty -d '
 ### Send a command `/commanding/send`
 Will perform validation first, and if successful will queue the command for further dispatching. As soon as it's queued, you get back an empty JSON object `{}`. Clients are required to specify a unique `sequenceNumber` for every command. The unicity is not currently enforced by the server, since it's basically there to help the client, and not necessarily the server.
 ```
-curl -XPOST http://localhost:8090/simulator/api/commanding/validate?pretty -d '
+curl -XPOST http://localhost:8090/simulator/api/commanding/send?pretty -d '
   {
     "commands": [
       {
