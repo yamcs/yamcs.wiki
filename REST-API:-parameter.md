@@ -9,9 +9,101 @@ curl -XGET http://localhost:8090/simulator/api/parameter/_get?pretty -d '
      ,"timeout":2000}
   }'
 ```
+```json
+{
+  "parameter" : [ {
+    "id" : {
+      "name" : "/SIMULATOR/SIMULATOR/Longitude"
+    },
+    "rawValue" : {
+      "type" : 0,
+      "floatValue" : -60.55
+    },
+    "engValue" : {
+      "type" : 0,
+      "floatValue" : -60.55
+    },
+    "acquisitionTime" : 1429799497246,
+    "generationTime" : 1429799481242,
+    "acquisitionStatus" : 0,
+    "processingStatus" : true,
+    "monitoringResult" : 1,
+    "acquisitionTimeUTC" : "2015-04-23T14:31:02.246",
+    "generationTimeUTC" : "2015-04-23T14:30:46.242"
+  }, {
+    "id" : {
+      "name" : "/SIMULATOR/SIMULATOR/Latitude"
+    },
+    "rawValue" : {
+      "type" : 0,
+      "floatValue" : 53.3
+    },
+    "engValue" : {
+      "type" : 0,
+      "floatValue" : 53.3
+    },
+    "acquisitionTime" : 1429799497246,
+    "generationTime" : 1429799481242,
+    "acquisitionStatus" : 0,
+    "processingStatus" : true,
+    "monitoringResult" : 1,
+    "acquisitionTimeUTC" : "2015-04-23T14:31:02.246",
+    "generationTimeUTC" : "2015-04-23T14:30:46.242"
+  }, {
+    "id" : {
+      "name" : "/SIMULATOR/SIMULATOR/Altitude"
+    },
+    "rawValue" : {
+      "type" : 0,
+      "floatValue" : 39759.0
+    },
+    "engValue" : {
+      "type" : 0,
+      "floatValue" : 39759.0
+    },
+    "acquisitionTime" : 1429799497246,
+    "generationTime" : 1429799481242,
+    "acquisitionStatus" : 0,
+    "processingStatus" : true,
+    "monitoringResult" : 1,
+    "acquisitionTimeUTC" : "2015-04-23T14:31:02.246",
+    "generationTimeUTC" : "2015-04-23T14:30:46.242"
+  } ]
+}
+```
 
+### Retrieve single parameter `/parameter/parameter_fqname`
+```
+curl -XGET http://localhost:8090/simulator/api/parameter/YSS/SIMULATOR/BatteryVoltage2?pretty
+```
+```json
+{
+  "id" : {
+    "name" : "/YSS/SIMULATOR/BatteryVoltage2"
+  },
+  "rawValue" : {
+    "type" : 2,
+    "uint32Value" : 244
+  },
+  "engValue" : {
+    "type" : 2,
+    "uint32Value" : 244
+  },
+  "acquisitionTime" : 1429801967511,
+  "generationTime" : 1429801951507,
+  "acquisitionStatus" : 0,
+  "processingStatus" : true,
+  "monitoringResult" : 1,
+  "acquisitionTimeUTC" : "2015-04-23T15:12:12.511",
+  "generationTimeUTC" : "2015-04-23T15:11:56.507"
+}
+```
+
+
+
+### Set multiple parameters `/parameter/_set`
+
+
+### Set single parameter
 POST /parameter/_set
 
-GET /parameter/parameter_fqname
-
-POST /parameter/parameter_fqname 
