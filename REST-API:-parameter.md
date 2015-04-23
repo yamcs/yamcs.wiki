@@ -2,7 +2,7 @@
 
 By default, the parameters are returned after they have been freshly updated (i.e. no cache). 
 The timeout option indicates how long should wait until the call shall return (with partial or no data).
-Instead of the timeout, the `fromCache:true` can be used to retrieve parameters from cache (if available). See [Parameter Cache] for description on how to configure YProcessor parameter cache.
+Instead of the timeout, the `fromCache:true` can be used to retrieve parameters from cache (if available). See [[Parameter Cache]] for description on how to configure YProcessor parameter cache.
 
 
 ```
