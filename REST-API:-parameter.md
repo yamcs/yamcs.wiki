@@ -1,4 +1,10 @@
 ### Retrieve multiple parameters `/parameter/_get`
+
+By default, the parameters are returned after they have been freshly updated (i.e. no cache). 
+The timeout option indicates how long should wait until the call shall return (with partial or no data).
+Instead of the timeout, the `fromCache:true` can be used to retrieve parameters from cache (if available).
+
+
 ```
 curl -XGET http://localhost:8090/simulator/api/parameter/_get?pretty -d '
   {
