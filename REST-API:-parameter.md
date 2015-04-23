@@ -1,4 +1,4 @@
-GET /parameter/_get
+### Retrieve multiple parameters `/parameter/_get`
 ```
 curl -XGET http://localhost:8090/simulator/api/parameter/_get?pretty -d '
   {
