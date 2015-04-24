@@ -1,7 +1,7 @@
-### Validate a command `/commanding/validate`
+### Validate a command `/commanding/validator`
 Empty response means the command was successfully validated.
 ```
-curl -XGET http://localhost:8090/simulator/api/commanding/validate?pretty -d '
+curl -XGET http://localhost:8090/simulator/api/commanding/validator?pretty -d '
   {
     "commands": [
       {
