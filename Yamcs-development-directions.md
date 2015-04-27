@@ -18,7 +18,7 @@
 
 7. Some sort of Audio Video integration -> this is what some people want but I (Nicolae) think should be out of Yamcs. Still some support from Yamcs for synchronized replays may be useful.
 
-8. <del>Replace TokyoCabinets with RocksDB - done
+8. <del>Replace TokyoCabinets with RocksDB </del> - done
 
 9. Add support for one traditional MySQL database (to be verified that it can meet the performance).
  
