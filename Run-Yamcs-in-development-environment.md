@@ -86,12 +86,9 @@ https://github.com/yamcs/yamcs-studio/releases
 
 5. Select the two projects BOY Examples and Simulator for import.
 
-6. Edit preferences
-CSS Applications -> Yamcs 
+6. Edit preferences -> Yamcs Server
 select hostname = the hostname or IP of the server running the yamcs server if different than localhost. 
 
-**After changing the connection properties, the yamcs-studio has to be restarted (bug to be fixed soon) **
-
-6. Double click Simulator-> TMPara -> FlightData.opi
+7. Double click Simulator-> TMPara -> FlightData.opi
 The displays should be open and show data.
 
