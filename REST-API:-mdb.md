@@ -1,21 +1,19 @@
 ### List Parameters `/mdb/parameters`
-Retrieve all parameter aliases under any namespace:
+Retrieve qualified parameter names:
 ```
 curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty
 ```
 ```json
 {
   "ids" : [ {
-    "name": "SIMULATOR_ccsds-apid",
-    "namespace": "MDB:OPS Name"
+    "name": "/YSS/SIMULATOR/ccsds-apid",
   }, {
-    "name": "ccsds-apid",
-    "namespace": "/SIMULATOR"
+    "name": "/YSS/SIMULATOR/packet-type",
   } ]
 }
 ```
 
-Retrieve all parameter aliases for specific namespaces:
+Retrieve parameter aliases for specific namespaces:
 ```
 curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty -d '{
   "namespaces": ["MDB:OPS Name"]
