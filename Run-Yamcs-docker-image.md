@@ -1,11 +1,13 @@
 #### Purpose
-Docker is a platform that allows to deploy and run applications. It gets the Yamcs application tested and deployed as fast as possible.
+Docker is a platform that allows to deploy and run applications. It gets the Yamcs server tested and deployed as fast as possible.
+
+The Yamcs Docker images have been tested currently on Linux only.
 
 #### Prerequisites: Install Docker
-Follow the instruction available on the Docker website: 
+Follow the instructions available on the Docker website: 
 https://docs.docker.com/installation/
 
-Try running the docker image "HelloWorld" as explained on the Docker website. If this works, you are good to continue.
+Try running the docker image "hello-world" as explained on the Docker website. If this works, you are good to continue.
 
 
 #### Building the Yamcs Docker images
