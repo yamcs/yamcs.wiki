@@ -25,6 +25,7 @@ Execute the following sequence of commands:
 > ./build
 
 ### Running the Yamcs Server as a Docker container
+The image yamcs-vanilla contains the Yamcs server executing against the default simulator. Both are started when the container starts.
 > ./run myYamcsServer 5445 8090
 
 ### Tips and Tricks with docker
