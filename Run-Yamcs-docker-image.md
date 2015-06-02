@@ -12,9 +12,13 @@ Try running the docker image "hello-world" as explained on the Docker website. I
 
 #### Building the Yamcs Docker images
 > git clone https://github.com/m-sc/yamcs-docker.git
+
 > cd java 
+
 > ./build
+
 > cd ../yamcs-vanilla
+
 > ./build
 
 #### Running the Yamcs Server as a Docker container
