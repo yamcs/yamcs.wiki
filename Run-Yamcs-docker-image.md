@@ -11,7 +11,10 @@ Try running the docker image "hello-world" as explained on the Docker website. I
 
 
 #### Building the Yamcs Docker images
-> git clone https://github.com/m-sc/yamcs-docker.git
+Execute the following sequence of commands:
+> git clone https://github.com/m-sc/yamcs-docker.git yamcs-docker
+
+> cd yamcs-docker
 
 > cd java 
 
