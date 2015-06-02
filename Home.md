@@ -19,6 +19,7 @@ Yamcs uses an embedded key-value database for storing all the received TM and se
 
 [[Run Yamcs in development environment|Run-Yamcs-in-development-environment]]
 
+[[Run Yamcs docker image|Run-Yamcs-docker-image]]
 
 [[Yamcs development directions]]
 
