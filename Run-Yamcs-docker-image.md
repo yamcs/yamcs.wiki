@@ -18,11 +18,13 @@ Currently, two images are available:
 * *yamcs-vanilla* is the actual Yamcs image
 
 ### *yamcs-vanilla* description:
-When building the image, Docker gets, builds and install the latest yamcs from the git repository and configure it with the default configuration file to run against the simulator.
+When building the image, Docker gets, builds and installs the latest Yamcs from the git repository and configures it with the default configuration file to run against the simulator.
+
 When you run the image:
-1 Yamcs server is started.
-2 the simulator is started.
-3 Both of them communicates and you can start playing with Yamcs (connect with yamcs-monitor, yamcs-studio ...)
+
+1. Yamcs server is started.
+2. The simulator is started.
+3. Both of them communicates and you can start playing with Yamcs (connect with yamcs-monitor, yamcs-studio, ...)
 
 
 ## Build the Docker images
@@ -52,7 +54,7 @@ To start a second *yamcs-vanilla* container, execute the run script with differe
 
 ## Tips and Tricks with docker
 
-* To list the existing container:
+* To list the existing containers:
 > docker ps -a
 
 * To access the console of an existing container:
@@ -61,8 +63,8 @@ To start a second *yamcs-vanilla* container, execute the run script with differe
 * To stop an existing container:
 > docker stop \<container_id\>
 
-* to re-start a stopped container:
+* To re-start a stopped container:
 > docker start \<container_id\>
 
-* to remove a container (note this does remove the image):
+* To remove a container (note this does remove the image):
 > docker rm \<container_id\>
