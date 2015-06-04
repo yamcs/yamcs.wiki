@@ -15,9 +15,9 @@ Try running the docker image "hello-world" as explained on the Docker website. I
 ### Available images:
 Currently, two images are available:
 * *java* is an intermediate image based on Ubuntu 14.04 and Oracle Java 8.
-* *yamcs-vanilla* is the actual Yamcs image
+* *yamcs-server* is the actual Yamcs image
 
-### *yamcs-vanilla* description:
+### *yamcs-server* description:
 When building the image, Docker gets, builds and installs the latest Yamcs from the git repository and configures it with the default configuration file to run against the simulator.
 
 When you run the image:
@@ -37,20 +37,20 @@ Execute the following sequence of commands:
 
 > ./build
 
-> cd ../yamcs-vanilla
+> cd ../yamcs-server
 
 > ./build
 
 ## Running the Yamcs Server as a Docker container
-The image *yamcs-vanilla* contains the Yamcs server executing against the default simulator. Both are started when the container starts.
+The image *yamcs-server* contains the Yamcs server executing against the default simulator. Both are started when the container starts.
 
-This commands starts a Docker container running the *yamcs-vanilla* image:
+This commands starts a Docker container running the *yamcs-server* image:
 
 > ./run myYamcsServer 5445 8090
 
-This starts a *yamcs-vanilla* container, specifying the container name and the local TCP ports to access HornetQ and WebServices.
+This starts a *yamcs-server* container, specifying the container name and the local TCP ports to access HornetQ and WebServices.
 
-To start a second *yamcs-vanilla* container, execute the run script with different parameters for the container name, and the TCP ports.
+To start a second *yamcs-server* container, execute the run script with different parameters for the container name, and the TCP ports.
 
 ## Tips and Tricks with docker
 
