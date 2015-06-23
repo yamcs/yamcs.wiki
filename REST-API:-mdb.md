@@ -28,7 +28,7 @@ curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty -d '{
 }
 ```
 
-### Get information about a parameter `/mdb/parameterInfo`
+### Get parameter info `/mdb/parameterInfo`
 Get information about a parameter:
 ```
 curl -XGET http://localhost:8090/simulator/api/mdb/parameterInfo?pretty -d '{
