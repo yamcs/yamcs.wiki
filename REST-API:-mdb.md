@@ -32,7 +32,7 @@ curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty -d '{
 Get information about a parameter:
 ```
 curl -XGET http://localhost:8090/simulator/api/mdb/parameterInfo?pretty -d '{
-    ids: [{"name": "SIMULATOR_ccsds-apid",
+    "list": [{"name": "SIMULATOR_ccsds-apid",
     "namespace": "MDB:OPS Name"}]
 }'
 ```
