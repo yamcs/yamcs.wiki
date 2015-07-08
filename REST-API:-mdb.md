@@ -12,6 +12,8 @@ curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty
   } ]
 }
 ```
+The result: TBW
+
 
 Retrieve parameter aliases for specific namespaces:
 ```
@@ -27,6 +29,8 @@ curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty -d '{
   } ]
 }
 ```
+The result: TBW
+
 
 ### Get parameter info `/mdb/parameterInfo`
 Get information about a parameter:
