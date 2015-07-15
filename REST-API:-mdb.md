@@ -35,7 +35,7 @@ curl -XGET http://localhost:8090/simulator/api/mdb/parameters?pretty -d '{
 ### Get parameter info `/mdb/parameterInfo`
 Get information about a parameter:
 ```
-curl -XGET http://localhost:8090/simulator/api/mdb/parameterInfo?pretty\&name="SIMULATOR_ccsds-apid"\&namespace="MDB:OPS Name"
+curl -XGET 'http://localhost:8090/simulator/api/mdb/parameterInfo?pretty&name=SIMULATOR_ccsds-apid&namespace=MDB:OPS Name'
 ```
 The result: **TBW**
 
