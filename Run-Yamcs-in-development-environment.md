@@ -5,9 +5,9 @@ If you have problems following the procedure below, see [[Known problems and Sol
 
 > sudo apt-get install git
 
-* install jdk at least version 7; on Ubuntu:
+* install jdk at least version 8; on Ubuntu:
 
-> sudo apt-get install openjdk-7-jdk
+> Either download from oracle, or apt-get install openjdk-o (from Ubuntu 14.10) or following these instructions: http://askubuntu.com/questions/521145/how-to-install-oracle-java-on-ubuntu-14-04
 
 * install maven; on Ubuntu:
 
@@ -25,7 +25,10 @@ If you have problems following the procedure below, see [[Known problems and Sol
 
 > cd tokyocabinet-java-1.24
 
-> export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64
+adapt accordingly to your java 8 installation:
+> export JAVA_HOME=/usr/lib/jvm/java-8-oracle/
+
+make sure you have the gcc compiler installed (apt-get-install gcc)
 
 > ./configure
 
