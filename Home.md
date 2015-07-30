@@ -14,14 +14,3 @@ The typical Yamcs deployment consists of:
 * Connected to Yamcs are a number of workstations which receive data and send commands. Together with the end-user applications, there can be other mission specific applications connected to Yamcs for performing mission planning, science data processing and various other tasks.
 
 Yamcs uses an embedded key-value database for storing all the received TM and sent TC.
-
-### Content:
-
-[[Run Yamcs in development environment|Run-Yamcs-in-development-environment]]
-
-[[Run Yamcs docker image|Run-Yamcs-docker-image]]
-
-[[Yamcs development directions]]
-
-
-[[REST API]]

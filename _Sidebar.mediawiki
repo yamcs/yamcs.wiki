@@ -18,6 +18,9 @@
 
 * '''WebSocket API'''
 ** [[ WebSocket-API | Overview ]]
+** [[ WebSocket-API:-Parameter | Parameter Updates ]]
+** [[ WebSocket-API:-Command History | Command History Updates ]]
+** [[ WebSocket-API:-Management | Management Updates ]]
 
 * '''Contributing'''
 ** [[ Run-Yamcs-in-development-environment | Development Environment ]]
