@@ -4,23 +4,21 @@ We recommend using the LGPL Java WebSocket client distributed as part of the yam
 
 ### Subscribe to Management Updates
 Within the websocket request envelope use these values:
-* `request-type` = management
-* `request` = subscribe
+* request-type `management`
+* request `subscribe`
 
 This will make your web socket connection receive updates on the following Yamcs data types (aka `ProtoDataType`):
 
 ##### CLIENT_INFO
 Updates on a client that is or was connected to Yamcs. Directly after sending a `management/subscribe` request, you will also get an update for all the clients that are connected at that point. As soon as a client is disconnected, you will also get an update on that.
 
-Here's an example output in JSON (with Protobuf, there's an applicable getter in the `WebSocketSubscriptionData`), where there are two clients:
+Here's example output in JSON (with Protobuf, there's an applicable getter in the `WebSocketSubscriptionData`), where there are two anonymous clients connected to a non-secured deployment of Yamcs:
 
 ```json
 [1,2,3]
 [1,4,1,{"dt":"CLIENT_INFO","data":{"instance":"simulator","id":1,"username":"unknown","applicationName":"Unknown","processorName":"realtime","state":0,"currentClient":false}}]
 [1,4,2,{"dt":"CLIENT_INFO","data":{"instance":"simulator","id":3,"username":"unknown","applicationName":"Unknown","processorName":"realtime","state":0,"currentClient":true}}]
 ```
-
-This is an example with two anonymous clients connected to a non-secure deployment of Yamcs.
 
 After the empty initial ACK, we receive two data messages, one for each connected client at that point. Notice the `currentClient` field which indicates whether this client info concerns your own web socket session. The `state` field indicates either CONNECTED (0) or DISCONNECTED (1). In case the other use would close its connection, we would thus get an update on that too.
 
@@ -47,7 +45,7 @@ Here's an example output in JSON (with Protobuf, there's an applicable getter in
 
 ### Get Client-Info
 Within the websocket request envelope use these values:
-* `request-type` = management
-* `request` = getClientInfo
+* request-type `management`
+* request `getClientInfo`
 
 This will return you a *one-time* data frame containing your own client info. The format is exactly the same as for the above described subscription updates.
