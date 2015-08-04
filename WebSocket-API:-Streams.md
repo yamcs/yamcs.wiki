@@ -52,6 +52,3 @@ As as result of the above call the server will write that data to the requested 
 ```json
 [1,2,3]
 ```
-
-
-This will return you a *one-time* data frame containing your own client info. The format is exactly the same as for the above described subscription updates.
