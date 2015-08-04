@@ -4,9 +4,9 @@ The Yamcs Processors can be of different types which are configured in `yprocess
 
 ```json
  realtime:
-    telemetryProvider: 
+    telemetryProvider:
        class: org.yamcs.tctm.YarchTmPacketProvider
-       args: 
+       args:
            stream: "tm_realtime"
     commandReleaser:
        class: org.yamcs.tctm.YarchTcCommandReleaser
@@ -31,7 +31,7 @@ The Yamcs Processors can be of different types which are configured in `yprocess
 ```
 
 #### Parameter Cache
-The parameterCache options can be used to enable or disable the cache. For a relatime channel the cache is a good idea. For a retrieval channel, the cache is usually disabled for attaining better performance (because only some parameters have to be extracted from packets).
+The parameterCache options can be used to enable or disable the cache. For a realtime channel the cache is a good idea. For a retrieval channel, the cache is usually disabled for attaining better performance (because only some parameters have to be extracted from packets).
 
-If the cacheAll option is set to false, the Parameter Cache will only contain the values for the subscribed parameters. If a parameter is not subscribed, trying to retrieve a value from cache will return nothing. 
+If the cacheAll option is set to false, the Parameter Cache will only contain the values for the subscribed parameters. If a parameter is not subscribed, trying to retrieve a value from cache will return nothing.
 When cacheAll is set to true, Yamcs will decode and cache all parameters.

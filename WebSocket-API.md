@@ -24,9 +24,3 @@ Assuming the default _simulator_ instance, WebSocket calls should be directed to
   - `3` Exception
   - `4` Data
 * `z` is a sequence counter. Basically this allows clients to couple a response with the original request.
-
-## API
-
-### Subscribe to Parameters
-
-### Subscribe to Command History
