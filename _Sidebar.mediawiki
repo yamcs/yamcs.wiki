@@ -19,6 +19,7 @@
 * '''WebSocket API'''
 ** [[ WebSocket-API | Overview ]]
 ** [[ WebSocket-API:-Parameter-Updates | Parameter Updates ]]
+** [[ WebSocket-API:-Alarm Notices | Alarm Notices ]]
 ** [[ WebSocket-API:-Command-History-Updates | Command History Updates ]]
 ** [[ WebSocket-API:-Management-Updates | Management Updates ]]
 ** [[ WebSocket-API:-Streams | Streams ]]
