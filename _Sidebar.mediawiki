@@ -10,6 +10,7 @@
 
 * '''REST API'''
 ** [[ REST-API | Overview ]]
+** [[ REST-API:-alarms | Alarms ]]
 ** [[ REST-API:-archive | Archive ]]
 ** [[ REST-API:-commanding | Commanding ]]
 ** [[ REST-API:-mdb | MDB ]]
