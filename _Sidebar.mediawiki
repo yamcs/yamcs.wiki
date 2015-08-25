@@ -7,7 +7,10 @@
 
 * '''Configuration'''
 ** [[ Parameter-Cache | Parameter Cache ]]
+** [[ Time-Service | Time Service ]]
 
+
+* '''System Parameters'''
 * '''REST API'''
 ** [[ REST-API | Overview ]]
 ** [[ REST-API:-alarms | Alarms ]]
@@ -16,6 +19,8 @@
 ** [[ REST-API:-mdb | MDB ]]
 ** [[ REST-API:-parameter | Parameters ]]
 ** [[ REST-API:-processor | Processors ]]
+** [[ REST-API:-simtime | Simulation Time ]]
+
 
 * '''WebSocket API'''
 ** [[ WebSocket-API | Overview ]]
