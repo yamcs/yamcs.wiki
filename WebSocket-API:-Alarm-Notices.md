@@ -3,7 +3,7 @@ The `alarms` resource type within the [[ WebSocket API ]] allows subscribing to 
 We recommend using the LGPL Java WebSocket client distributed as part of the yamcs-api jar, but if that is not an option, this is the protocol:
 
 ### Subscribe to Alarm Notices
-Within the websocket request envelope use these values:
+Within the WebSocket request envelope use these values:
 * request-type `alarms`
 * request `subscribe`
 
@@ -20,8 +20,8 @@ Here's example output in JSON (with Protobuf, there's an applicable getter in th
 ```
 
 ### Unsubscribe
-Within the websocket request envelope use these values:
+Within the WebSocket request envelope use these values:
 * request-type `alarms`
 * request `unsubscribe`
 
-This will stop your websocket connection from getting further alarm updates.
+This will stop your WebSocket connection from getting further alarm updates.
