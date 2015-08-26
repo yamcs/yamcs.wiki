@@ -19,19 +19,25 @@ curl -XGET http://localhost:8090/simulator/api/alarms?pretty
         "type" : 2,
         "uint32Value" : 227
       },
-      "acquisitionTime" : 1439443662309,
-      "generationTime" : 1439443645281,
+      "acquisitionTime" : 1440576556724,
+      "generationTime" : 1440576539714,
       "acquisitionStatus" : 0,
       "processingStatus" : true,
-      "monitoringResult" : 17,
-      "acquisitionTimeUTC" : "2015-08-13T05:27:06.309",
-      "generationTimeUTC" : "2015-08-13T05:26:49.281",
-      "watchLow" : 400.0,
-      "warningLow" : 300.0,
-      "distressLow" : 200.0,
-      "criticalLow" : 500.0,
-      "expirationTime" : 1439443663809,
-      "expirationTimeUTC" : "2015-08-13T05:27:07.809"
+      "monitoringResult" : 21,
+      "acquisitionTimeUTC" : "2015-08-26T08:08:40.724",
+      "generationTimeUTC" : "2015-08-26T08:08:23.714",
+      "watchLow" : 10.0,
+      "watchHigh" : 12.0,
+      "warningLow" : 30.0,
+      "warningHigh" : 32.0,
+      "distressLow" : 40.0,
+      "distressHigh" : 42.0,
+      "criticalLow" : 60.0,
+      "criticalHigh" : 62.0,
+      "severeLow" : 80.0,
+      "severeHigh" : 82.0,
+      "expirationTime" : 1440576558224,
+      "expirationTimeUTC" : "2015-08-26T08:08:42.224"
     },
     "mostSevereValue" : {
       "id" : {
@@ -45,19 +51,25 @@ curl -XGET http://localhost:8090/simulator/api/alarms?pretty
         "type" : 2,
         "uint32Value" : 227
       },
-      "acquisitionTime" : 1439443662309,
-      "generationTime" : 1439443645281,
+      "acquisitionTime" : 1440576556724,
+      "generationTime" : 1440576539714,
       "acquisitionStatus" : 0,
       "processingStatus" : true,
-      "monitoringResult" : 17,
-      "acquisitionTimeUTC" : "2015-08-13T05:27:06.309",
-      "generationTimeUTC" : "2015-08-13T05:26:49.281",
-      "watchLow" : 400.0,
-      "warningLow" : 300.0,
-      "distressLow" : 200.0,
-      "criticalLow" : 500.0,
-      "expirationTime" : 1439443663809,
-      "expirationTimeUTC" : "2015-08-13T05:27:07.809"
+      "monitoringResult" : 21,
+      "acquisitionTimeUTC" : "2015-08-26T08:08:40.724",
+      "generationTimeUTC" : "2015-08-26T08:08:23.714",
+      "watchLow" : 10.0,
+      "watchHigh" : 12.0,
+      "warningLow" : 30.0,
+      "warningHigh" : 32.0,
+      "distressLow" : 40.0,
+      "distressHigh" : 42.0,
+      "criticalLow" : 60.0,
+      "criticalHigh" : 62.0,
+      "severeLow" : 80.0,
+      "severeHigh" : 82.0,
+      "expirationTime" : 1440576558224,
+      "expirationTimeUTC" : "2015-08-26T08:08:42.224"
     },
     "currentValue" : {
       "id" : {
@@ -65,41 +77,47 @@ curl -XGET http://localhost:8090/simulator/api/alarms?pretty
       },
       "rawValue" : {
         "type" : 2,
-        "uint32Value" : 294
+        "uint32Value" : 223
       },
       "engValue" : {
         "type" : 2,
-        "uint32Value" : 294
+        "uint32Value" : 223
       },
-      "acquisitionTime" : 1439443699714,
-      "generationTime" : 1439443682710,
+      "acquisitionTime" : 1440577186414,
+      "generationTime" : 1440577169410,
       "acquisitionStatus" : 0,
       "processingStatus" : true,
-      "monitoringResult" : 17,
-      "acquisitionTimeUTC" : "2015-08-13T05:27:43.714",
-      "generationTimeUTC" : "2015-08-13T05:27:26.710",
-      "watchLow" : 400.0,
-      "warningLow" : 300.0,
-      "distressLow" : 200.0,
-      "criticalLow" : 500.0,
-      "expirationTime" : 1439443701214,
-      "expirationTimeUTC" : "2015-08-13T05:27:45.214"
+      "monitoringResult" : 21,
+      "acquisitionTimeUTC" : "2015-08-26T08:19:10.414",
+      "generationTimeUTC" : "2015-08-26T08:18:53.410",
+      "watchLow" : 10.0,
+      "watchHigh" : 12.0,
+      "warningLow" : 30.0,
+      "warningHigh" : 32.0,
+      "distressLow" : 40.0,
+      "distressHigh" : 42.0,
+      "criticalLow" : 60.0,
+      "criticalHigh" : 62.0,
+      "severeLow" : 80.0,
+      "severeHigh" : 82.0,
+      "expirationTime" : 1440577187914,
+      "expirationTimeUTC" : "2015-08-26T08:19:11.914"
     },
-    "violations" : 7
+    "violations" : 102
   } ]
 }
 ```
 
 When using Protobuf, the response can be deserialized as `Rest.GetAlarmsResponse`.
 
-### Clear an alarm
+### Acknowledge an alarm
 ```
-curl -XDELETE 'http://localhost:8090/simulator/api/alarms/(alarmId)/my/qualified/parameter/name'
+curl -XPOST http://localhost:8090/simulator/api/alarms/acknowledge/(alarmId)/my/qualified/parameter/name -d '{"message": "bla bla"}'
 ```
 
 For example to clear the alarm above:
 ```
-curl -XDELETE 'http://localhost:8090/simulator/api/alarms/3/YSS/SIMULATOR/O2TankTemp?pretty'
+curl -XPOST http://localhost:8090/simulator/api/alarms/acknowledge/3/YSS/SIMULATOR/O2TankTemp?pretty -d '{"message": "bla bla"}'
 ```
 
 If you get an empty response, the clear was successful:
@@ -114,4 +132,4 @@ If the alarm could not be cleared, you get a message why that is. For instance:
 }
 ```
 
-When using Protobuf the response can be deserialized as `Rest.ClearAlarmResponse`
+When using Protobuf, send a request body of type `Rest.AcknowledgeAlarmRequest`. The response can be deserialized as `Rest.AcknowledgeAlarmResponse`
