@@ -1,17 +1,20 @@
 '''Contents'''
 * [[ Home | Yamcs Wiki ]]
 
+'''Yamcs Server'''
 * '''Running Yamcs'''
 ** [[ Run-Yamcs-docker-image | Yamcs with Docker ]]
 ** [[ Known-problems-and-Solutions | Known Problems and Solutions ]]
 
-* '''Server Configuration'''
+* '''Configuration'''
 ** [[ Parameter-Cache | Parameter Cache ]]
 ** [[ Time-Service | Time Service ]]
 ** [[ Web-API-Configuration | Web API ]]
 
 
 * '''System Parameters'''
+
+''' Client APIs'''
 * '''REST API'''
 ** [[ REST-API | Overview ]]
 ** [[ REST-API:-alarms | Alarms ]]
@@ -31,6 +34,6 @@
 ** [[ WebSocket-API:-Management-Updates | Management Updates ]]
 ** [[ WebSocket-API:-Streams | Streams ]]
 
-* '''Contributing'''
-** [[ Run-Yamcs-in-development-environment | Development Environment ]]
-** [[ Yamcs-development-directions | Development Directions ]]
+'''Contributing'''
+* [[ Run-Yamcs-in-development-environment | Development Environment ]]
+* [[ Yamcs-development-directions | Development Directions ]]
