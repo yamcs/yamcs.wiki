@@ -115,17 +115,17 @@ When using Protobuf, the response can be deserialized as `Rest.GetAlarmsResponse
 curl -XPOST http://localhost:8090/simulator/api/alarms/acknowledge/(alarmId)/my/qualified/parameter/name -d '{"message": "bla bla"}'
 ```
 
-For example to clear the alarm above:
+For example to acknowledge the alarm above:
 ```
 curl -XPOST http://localhost:8090/simulator/api/alarms/acknowledge/3/YSS/SIMULATOR/O2TankTemp?pretty -d '{"message": "bla bla"}'
 ```
 
-If you get an empty response, the clear was successful:
+If you get an empty response, the acknowledge was successful:
 ```json
 {}
 ````
 
-If the alarm could not be cleared, you get a message why that is. For instance:
+If the alarm could not be acknowledged, you get a message why that is. For instance:
 ```json
 {
   "errorMessage" : "Parameter /YSS/SIMULATOR/O2TankTemp is not in state of alarm"
