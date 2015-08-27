@@ -2,20 +2,20 @@
 * [[ Home | Yamcs Wiki ]]
 
 '''Yamcs Server'''
-* '''Running Yamcs'''
+* Running Yamcs
 ** [[ Run-Yamcs-docker-image | Yamcs with Docker ]]
 ** [[ Known-problems-and-Solutions | Known Problems and Solutions ]]
 
-* '''Configuration'''
+* Configuration
 ** [[ Parameter-Cache | Parameter Cache ]]
 ** [[ Time-Service | Time Service ]]
 ** [[ Web-API-Configuration | Web API ]]
 
 
-* '''System Parameters'''
+* System Parameters
 
 ''' Client APIs'''
-* '''REST API'''
+* REST API
 ** [[ REST-API | Overview ]]
 ** [[ REST-API:-alarms | Alarms ]]
 ** [[ REST-API:-archive | Archive ]]
@@ -26,7 +26,7 @@
 ** [[ REST-API:-simtime | Simulation Time ]]
 
 
-* '''WebSocket API'''
+* WebSocket API
 ** [[ WebSocket-API | Overview ]]
 ** [[ WebSocket-API:-Parameter-Updates | Parameter Updates ]]
 ** [[ WebSocket-API:-Alarm Notices | Alarm Notices ]]
