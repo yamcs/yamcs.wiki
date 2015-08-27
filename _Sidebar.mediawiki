@@ -1,7 +1,6 @@
 '''Contents'''
 * [[ Home | Yamcs Wiki ]]
 
-'''Yamcs Server'''
 * '''Running Yamcs'''
 ** [[ Run-Yamcs-docker-image | Yamcs with Docker ]]
 ** [[ Known-problems-and-Solutions | Known Problems and Solutions ]]
@@ -13,6 +12,10 @@
 
 
 * '''System Parameters'''
+
+* '''Contributing'''
+* [[ Run-Yamcs-in-development-environment | Development Environment ]]
+* [[ Yamcs-development-directions | Development Directions ]]
 
 '''REST API'''
 * [[ REST-API | Overview ]]
@@ -32,7 +35,3 @@
 * [[ WebSocket-API:-Command-History-Updates | Command History Updates ]]
 * [[ WebSocket-API:-Management-Updates | Management Updates ]]
 * [[ WebSocket-API:-Streams | Streams ]]
-
-'''Contributing'''
-* [[ Run-Yamcs-in-development-environment | Development Environment ]]
-* [[ Yamcs-development-directions | Development Directions ]]
