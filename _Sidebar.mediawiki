@@ -5,7 +5,7 @@
 ** [[ Run-Yamcs-docker-image | Yamcs with Docker ]]
 ** [[ Known-problems-and-Solutions | Known Problems and Solutions ]]
 
-* '''Configuration'''
+* '''Server Configuration'''
 ** [[ Parameter-Cache | Parameter Cache ]]
 ** [[ Time-Service | Time Service ]]
 ** [[ Web-API-Configuration | Web API ]]
