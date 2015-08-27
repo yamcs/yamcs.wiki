@@ -1,22 +1,6 @@
 Yamcs provides a RESTful web service allowing remote tools to interface with a growing set of internals.
 
-All operations accept and deliver both JSON and Protobuf. The `.proto` files that define the contract of the REST endpoint are included in the yamcs source code. Using the `protoc` compiler, clients can easily generate serialization code for Java, Python or C++.
-
-## Configuration
-
-In `yamcs.yaml` define the exposed port. Traffic on this port is multiplexed with other web tools such as the [[WebSocket API]] and the web displays.
-```yaml
-    webPort: 8090
-```
-
-In `yamcs.(instance).yaml` activate the `YamcsWebService`.
-```yaml
-    services:
-      - [...]
-      - org.yamcs.web.YamcsWebService
-```
-
-## API
+All operations accept and deliver both JSON and Protobuf. The `.proto` files that define the contract of the REST endpoint are included in the yamcs source code. Using the `protoc` compiler, client code can be generated for Java, Python, C++ and more.
 
 All operations documented in the pages linked below assume the default _simulator_ instance. They also assume that the client is sending and asking JSON messages. However, the server is also capable of reading and writing binary data using Google Protocol Buffers. If -as a client- you are sending in the Protobuf wire format, change the HTTP `Content-Type` header to `application/octet-stream`. If you also want the server to respond with Protobuf messages, set the HTTP `Accept` header to `application/octet-stream`.
 
