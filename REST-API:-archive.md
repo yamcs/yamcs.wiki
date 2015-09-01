@@ -1,14 +1,19 @@
-### Dump data (Parameters, Packets, Processed Parameters, Events, Command History) from the archive `api/archive`
-This is the trickiest operation of all, since we use HTTP 1.1 chunked encoding for the response. The server doesn't know upfront how big the set of requested data might actually be (it could be multiple gigabytes). Packets are sent chunk by chunk in one long response. It is up to the client to decide whether to wait for all the chunks to arrive, or whether to be clever and do something useful with separate chunks. The `.proto` description contains the description for one chunk, not for the combined result.
+### Fetch archive data `api/archive`
 
-The start and stop time that are currently required need to be encoded in Yamcs internal time. The `TimeEncoding` helper class in yamcs-api can help with that. We might provide options in the future to specify a different supported time format, but for now you need to rely on yamcs-api.
+Fetches Parameters, Packets, Processed Parameters, Events and/or Command History from the Yamcs Archive. The API of this method is likely to change in the near future.
 
-In the future we will likely split this api up for the various different data types.
+Filters are specified in the request body, and should always include at least a `start` and a `stop` value. These are to be encoded in the internal Yamcs time format (use `TimeEncoding` from `yamcs-api`). We might make this configurable in the future.
 
 Request the command history:
 ```
 curl -XGET http://localhost:8090/simulator/api/archive -d '{"start": 1425686400,"stop": 1426636800,"commandHistoryRequest": {}}'
 ```
 
+In practice the Yamcs archive could be very big. Therefore, responses are by default limited to about 1MB. Anything above will generate a server error. If your client is expected to fetch more data than that, you should use the `stream`-option like so:
+
 Request parameters:
-> TODO
+```
+curl -XGET http://localhost:8090/simulator/api/archive -d '{"start": 1425686400,"stop": 1426636800,"commandHistoryRequest": {}}'
+```
+
+Notice in the response that we now receive multiple individually delimited JSON messages, therefore your JSON client does not need to wait for the full response before starting processing. For Protobuf clients, the individual message are prefixed with their byte-size (Protobuf is not a self-delimiting message format).
