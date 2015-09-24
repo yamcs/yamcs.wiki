@@ -1,4 +1,4 @@
-Welcome to the YAMCS Wiki!
+Welcome to the Yamcs Wiki!
 
 The Wiki is being written in parallel with the further software development, so please be patient and visit this page regularly to see updates.
 
