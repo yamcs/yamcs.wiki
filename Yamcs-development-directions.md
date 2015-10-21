@@ -21,10 +21,10 @@
 8. <del>Replace TokyoCabinets with RocksDB </del> - done
 
 9. Add support for one traditional MySQL database (to be verified that it can meet the performance).
- 
+
 10. Add support for a "big data" database such as HBase.
 
-11. XTCE  Definition:
+11. XTCE Definition:
  - Improve array support (I think that's a separate concept than repeats in XTCE)
  - Use a custom parser for interpreting arbitrarily nested conditions throughout the spreadsheet XTCE definition
  - Context-specific calibrators (not sure how useful, is included in the new PUS standard).
@@ -38,5 +38,5 @@
 - some (web based) GUI for navigating the XTCEDB would be a nice-to-have.
 - improve that yamcs-web USS clone and make it work also for OPIs
 - make the manual beginner-friendly
-- on another note, I'm often bugged that I have to open each client separately. Maybe there's some things that can be done there, without loosing any of the current flexibility.
+- on another note, I'm often bugged that I have to open each client separately. Maybe there's some things that can be done there, without losing any of the current flexibility.
 - <del>JDK 8</del> done

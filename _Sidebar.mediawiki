@@ -8,7 +8,6 @@
 * '''Configuration'''
 ** [[ Parameter-Cache | Parameter Cache ]]
 ** [[ Time-Service | Time Service ]]
-** [[ Web-API-Configuration | Web API ]]
 
 
 * '''System Parameters'''
@@ -16,24 +15,3 @@
 * '''Contributing'''
 ** [[ Run-Yamcs-in-development-environment | Development Environment ]]
 ** [[ Yamcs-development-directions | Development Directions ]]
-
-'''REST API'''
-* [[ REST-API | Overview ]]
-* [[ REST-API:-alarms | Alarms ]]
-* [[ REST-API:-archive | Archive ]]
-* [[ REST-API:-commanding | Commanding ]]
-* [[ REST-API:-events | Events ]]
-* [[ REST-API:-mdb | MDB ]]
-* [[ REST-API:-parameter | Parameters ]]
-* [[ REST-API:-processor | Processors ]]
-* [[ REST-API:-simtime | Simulation Time ]]
-
-
-'''WebSocket API'''
-* [[ WebSocket-API | Overview ]]
-* [[ WebSocket-API:-Parameter-Updates | Parameter Updates ]]
-* [[ WebSocket-API:-Alarm Notices | Alarm Notices ]]
-* [[ WebSocket-API:-Command-History-Updates | Command History Updates ]]
-* [[ WebSocket-API:-Event Updates | Event Updates ]]
-* [[ WebSocket-API:-Management-Updates | Management Updates ]]
-* [[ WebSocket-API:-Streams | Streams ]]
