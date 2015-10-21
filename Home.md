@@ -1,6 +1,4 @@
-Welcome to the Yamcs Wiki!
-
-The Wiki is being written in parallel with the further software development, so please be patient and visit this page regularly to see updates.
+## Docs are now maintained at www.yamcs.org/docs
 
 ### Overview
 
