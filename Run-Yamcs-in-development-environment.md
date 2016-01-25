@@ -15,7 +15,7 @@ If you have problems following the procedure below, see [[Known problems and Sol
 
 -----------------------------------------------------------------
 _Optional: install tokyocabinet database_ 
-(by default RocksDB is now the Yamcs database engine)
+(RocksDB is now the default Yamcs database engine)
 
 * install tokyocabinets; On Ubuntu:
 
@@ -53,6 +53,7 @@ _(End of optional tokyocabinet install)_
 
 3. there is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
 > sh make-live-devel.sh
+
 #### Run the simulator
 1. cd live
 
@@ -71,7 +72,7 @@ In another terminal:
 You should get something like:
 >Feb 20 17:17:40.661 [1] org.yamcs.HornetQAuthManager start WARNING:LDAP disabled, all connections are allowed and have full permissions.
 
->yamcsstartup success
+>org.yamcs.YamcsServer setupYamcsServer INFO:Server running... press ctrl-c to stop
 
 You can now run also yamcs-monitor
 
