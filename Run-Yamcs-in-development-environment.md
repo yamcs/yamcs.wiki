@@ -13,7 +13,11 @@ If you have problems following the procedure below, see [[Known problems and Sol
 
 > sudo apt-get install maven
 
-* install tokyocabinets (soon to be replaced by rocksdb); On Ubuntu:
+-----------------------------------------------------------------
+_Optional: install tokyocabinet database_ 
+(by default RocksDB is now the Yamcs database engine)
+
+* install tokyocabinets; On Ubuntu:
 
 > sudo apt-get install libtokyocabinet-dev
 
@@ -35,6 +39,10 @@ make sure you have the gcc compiler installed (apt-get-install gcc)
 > make
 
 > sudo make install
+
+_(End of optional tokyocabinet install)_
+
+-----------------------------------------------------------------
 
 #### Download and compile Yamcs
 1. clone the repository:
@@ -94,4 +102,3 @@ select hostname = the hostname or IP of the server running the yamcs server if d
 
 7. Double click Simulator-> TMPara -> FlightData.opi
 The displays should be open and show data.
-
