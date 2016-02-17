@@ -6,9 +6,11 @@
   - integration for replays
   - integration for events
 
-2. Integration with [SPELL](https://code.google.com/p/spell-sat/) for procedure execution/monitoring.
+2. <del>Integration with [SPELL](https://code.google.com/p/spell-sat/) for procedure execution/monitoring.</del>
 
-3. Archive improvements especially related to post-processing function. Trend analysis, failure detection and all kind of goodies.
+3. <del>Parameter Archive useful for post-processing function. </del>
+
+4. Trend analysis, failure detection and all kind of goodies.
 
 4. <del>Finalize and make official the REST interface for retrieving data from archive.</del> (done)
 
