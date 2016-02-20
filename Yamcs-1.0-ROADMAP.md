@@ -2,3 +2,5 @@
 We should get lines coverage for all packages except the org.yamcs.ui* and org.yamcs.protobuf to at least 60%. 
 
 2. Improve documentation
+
+3. Provide archive backup functionality
