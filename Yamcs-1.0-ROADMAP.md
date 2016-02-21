@@ -4,3 +4,5 @@ We should get lines coverage for all packages except the org.yamcs.ui* and org.y
 2. Improve documentation
 
 3. Provide archive backup functionality
+
+4. Clarify licensing issues: contributor agreement, how AGPL interferes with own proprietary modules.
