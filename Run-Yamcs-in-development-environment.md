@@ -77,7 +77,7 @@ You can now run also yamcs-monitor
 
 >bin/yamcs-monitor.sh
 
-and connect to yamcs at <hostname>:5445, using File -> Connect to Yamcs
+and connect to yamcs on localhost port 5445, using File -> Connect to Yamcs
 
 #### Run Yamcs-Studio
 
