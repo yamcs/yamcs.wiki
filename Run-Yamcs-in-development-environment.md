@@ -14,7 +14,7 @@ If you have problems following the procedure below, see [[Known problems and Sol
 > sudo apt-get install maven
 
 -----------------------------------------------------------------
-_Optional: install tokyocabinet database_ 
+#### Optional: install tokyocabinet database
 (RocksDB is now the default Yamcs database engine)
 
 * install tokyocabinets; On Ubuntu:
@@ -40,7 +40,6 @@ make sure you have the gcc compiler installed (apt-get-install gcc)
 
 > sudo make install
 
-_(End of optional tokyocabinet install)_
 
 -----------------------------------------------------------------
 
