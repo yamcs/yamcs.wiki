@@ -40,8 +40,7 @@ Start IntelliJ, from its installation directory type:
 
     bin/idea.sh
 
-[image]
-
+![](https://cloud.githubusercontent.com/assets/7781399/13851193/7dbd8dec-ec5d-11e5-87fb-d752cb3ca820.png)
 
 Import Project -> Select Yamcs directory -> Import Project from external model 
 
@@ -70,7 +69,7 @@ This will allow to trigger the build from the IDE and link errors to the source 
 
 Open Window "Maven Projects", select Yamcs -> Lifecycle -> install, right click and select "Create yamcs'[..."
 
-[image]
+![](https://cloud.githubusercontent.com/assets/7781399/13851194/7dbf168a-ec5d-11e5-811e-0f70540a7aca.png)
 
 Edit the command line to: "_clean install -DskipTests_"
 
@@ -107,7 +106,7 @@ Parameters: -r $ProjectFileDir$/live/etc/.  $ProjectFileDir$/yamcs-core/target/c
 
 (This is to copy the configuration file where the process will look for it... might be improved)
 
-[image]
+![](https://cloud.githubusercontent.com/assets/7781399/13851399/47d0f358-ec5e-11e5-9630-d926662681db.png)
 
 ### Set the path to load other yamcs libraries
 
@@ -135,4 +134,4 @@ Start the run configuration in debug mode.
 
 IntelliJ should break on the line.
 
-[image]
+![](https://cloud.githubusercontent.com/assets/7781399/13851480/b1d58264-ec5e-11e5-9337-9049b4ddc93d.png)
