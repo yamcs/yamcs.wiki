@@ -10,18 +10,24 @@ This section focus on IntelliJ and describes the steps to:
 # Prerequisites
 
 Get Yamcs source code from Git.
+
     git clone https://github.com/yamcs/yamcs.git
 
 Compile it using Maven.
+
     mvn clean install -DskipTests
 
 Create the live directory.
+
     ./make-live-devel.sh
 
 Check Yamcs is running fine:
+
     cd live
     bin/yamcs-server.sh
+
 You can see this line: 
+
     "Server running... press ctrl-c to stop"
 
 # Load and Browse Yamcs project in IntelliJ
@@ -30,11 +36,8 @@ You can see this line:
 Get the Community (free) version of IntelliJ:
 https://www.jetbrains.com/idea/
 
-Get Oracle Java 8 JDK:
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+Start IntelliJ, from its installation directory type:
 
-Start IntelliJ and setup Java 8 as your JDK:
-from the IntelliJ installation directory type:
     bin/idea.sh
 
 [image]
@@ -74,6 +77,7 @@ Edit the command line to: "_clean install -DskipTests_"
 Select OK
 
 On the upper right corner, select your new run config and run it.
+
 Check that the Maven Build is successful.
 
 
@@ -120,6 +124,7 @@ Select the configuration and run it.
 Check that the Server has started properly.
 
 You can see this line: 
+
     "Server running... press ctrl-c to stop"
 
 # Test the debug mode
