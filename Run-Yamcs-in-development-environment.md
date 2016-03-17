@@ -79,6 +79,10 @@ You can now run also yamcs-monitor
 
 and connect to yamcs on localhost port 5445, using File -> Connect to Yamcs
 
+#### Setup the IDE
+You can continue by importing Yamcs in the IntelliJ IDE following instructions on this page:
+[Setup-Yamcs-in-IDE](https://github.com/yamcs/yamcs/wiki/Setup-Yamcs-in-IDE--(IntelliJ))
+
 #### Run Yamcs-Studio
 
 Prerequisite: Java 8
