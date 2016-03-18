@@ -102,7 +102,7 @@ Before Launch: add new "External tool" with the following parameters:
 
 Program: cp
 
-Parameters: -r $ProjectFileDir$/live/etc/.  $ProjectFileDir$/yamcs-core/target/classes/
+Parameters: -rL $ProjectFileDir$/live/etc/.  $ProjectFileDir$/yamcs-core/target/classes/
 
 (This is to copy the configuration file where the process will look for it... might be improved)
 
