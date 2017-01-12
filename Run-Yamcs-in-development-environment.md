@@ -1,29 +1,30 @@
 If you have problems following the procedure below, see [[Known problems and Solutions]].
+(example commands are valid for Ubuntu)
 
 #### Prerequisites:
-* install git; on Ubuntu:
+Install git:
 
     sudo apt-get install git
 
-* install jdk at least version 8; on Ubuntu:
-** Either download from oracle, or
-** apt-get install openjdk-o (from Ubuntu 14.10), or
-** follow these instructions: http://askubuntu.com/questions/521145/how-to-install-oracle-java-on-ubuntu-14-04
+Install JDK version 8:
+* Either download from oracle, or
+* `apt-get install openjdk-o` (from Ubuntu 14.10), or
+* follow these instructions: http://askubuntu.com/questions/521145/how-to-install-oracle-java-on-ubuntu-14-04
 
-* install maven; on Ubuntu:
+Install maven:
 
     sudo apt-get install maven
 
 
 #### Download and compile Yamcs
-1. clone the repository:
+Clone the repository:
     git clone https://github.com/yamcs/yamcs.git
 
-2. compile and install jars in your maven repository:
+Compile and install jars in your maven repository:
     cd yamcs
     mvn compile install -Dmaven.test.skip=true
 
-3. there is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
+There is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
     sh make-live-devel.sh
 
 #### Run the simulator
