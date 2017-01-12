@@ -19,6 +19,7 @@ If you have problems following the procedure below, see [[Known problems and Sol
 > git clone https://github.com/yamcs/yamcs.git
 
 2. compile and install jars in your maven repository:
+> cd yamcs
 > mvn compile install -Dmaven.test.skip=true
 
 3. there is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
