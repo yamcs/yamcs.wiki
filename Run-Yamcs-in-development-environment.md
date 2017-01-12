@@ -3,32 +3,32 @@ If you have problems following the procedure below, see [[Known problems and Sol
 #### Prerequisites:
 * install git; on Ubuntu:
 
-> sudo apt-get install git
+    sudo apt-get install git
 
 * install jdk at least version 8; on Ubuntu:
-
-> Either download from oracle, or apt-get install openjdk-o (from Ubuntu 14.10) or following these instructions: http://askubuntu.com/questions/521145/how-to-install-oracle-java-on-ubuntu-14-04
+** Either download from oracle, or
+** apt-get install openjdk-o (from Ubuntu 14.10), or
+** follow these instructions: http://askubuntu.com/questions/521145/how-to-install-oracle-java-on-ubuntu-14-04
 
 * install maven; on Ubuntu:
 
-> sudo apt-get install maven
+    sudo apt-get install maven
 
 
 #### Download and compile Yamcs
 1. clone the repository:
-> git clone https://github.com/yamcs/yamcs.git
+    git clone https://github.com/yamcs/yamcs.git
 
 2. compile and install jars in your maven repository:
-> cd yamcs <br/>
-> mvn compile install -Dmaven.test.skip=true
+    cd yamcs
+    mvn compile install -Dmaven.test.skip=true
 
 3. there is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
-> sh make-live-devel.sh
+    sh make-live-devel.sh
 
 #### Run the simulator
-1. cd live
-
-2. bin/simulator.sh
+    cd live
+    bin/simulator.sh
 
 #### Run Yamcs
 In another terminal:
@@ -41,13 +41,12 @@ In another terminal:
 3. bin/yamcs-server.sh
 
 You should get something like:
->Feb 20 17:17:40.661 [1] org.yamcs.HornetQAuthManager start WARNING:LDAP disabled, all connections are allowed and have full permissions.
-
->org.yamcs.YamcsServer setupYamcsServer INFO:Server running... press ctrl-c to stop
+    Feb 20 17:17:40.661 [1] org.yamcs.HornetQAuthManager start WARNING:LDAP disabled, all connections are allowed and have full permissions.
+    org.yamcs.YamcsServer setupYamcsServer INFO:Server running... press ctrl-c to stop
 
 You can now run also yamcs-monitor
 
->bin/yamcs-monitor.sh
+    bin/yamcs-monitor.sh
 
 and connect to yamcs on localhost port 8090, using File -> Connect to Yamcs
 
