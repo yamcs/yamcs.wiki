@@ -19,7 +19,7 @@ If you have problems following the procedure below, see [[Known problems and Sol
 > git clone https://github.com/yamcs/yamcs.git
 
 2. compile and install jars in your maven repository:
-> cd yamcs
+> cd yamcs <br/>
 > mvn compile install -Dmaven.test.skip=true
 
 3. there is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
@@ -34,9 +34,9 @@ If you have problems following the procedure below, see [[Known problems and Sol
 In another terminal:
 1. cd live
 
-2. Yamcs needs to have write access to /storage directory. It uses that for hornetq paging and also for archive. If you want to use a different directory, please change it in these two files:
- - etc/hornetq-configuration.xml 
- -  etc/yamcs.yaml
+2. Yamcs needs to have write access to /storage directory. It uses that for ActiveMQ/Artemis paging and also for archive. If you want to use a different directory, please change it in these two files:
+ - etc/artemis.xml 
+ - etc/yamcs.yaml
 
 3. bin/yamcs-server.sh
 
@@ -49,7 +49,7 @@ You can now run also yamcs-monitor
 
 >bin/yamcs-monitor.sh
 
-and connect to yamcs on localhost port 5445, using File -> Connect to Yamcs
+and connect to yamcs on localhost port 8090, using File -> Connect to Yamcs
 
 #### Setup the IDE
 You can continue by importing Yamcs in the IntelliJ IDE following instructions on this page:
@@ -63,7 +63,7 @@ Assuming you have downloaded and unzipped the yamcs studio from
 https://github.com/yamcs/yamcs-studio/releases
 
 1. Run yamcs-studio
->./yamcs-studio
+>././Yamcs\ Studio
 
 2. Select as workspace a new non-existing directory 
 
