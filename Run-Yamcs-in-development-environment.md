@@ -11,8 +11,8 @@ If you have problems following the procedure below, see [[Known problems and Sol
 2. Install JDK version 8:
 
  * Either download from oracle, or
- * `apt-get install openjdk-o` (from Ubuntu 14.10), or
- * follow these instructions: http://askubuntu.com/questions/521145/how-to-install-oracle-java-on-ubuntu-14-04
+ * `apt-get install openjdk-8-jdk` (from Ubuntu 14.10), or
+ * Follow these instructions: http://askubuntu.com/questions/521145/how-to-install-oracle-java-on-ubuntu-14-04
 
 3. Install maven:
 
@@ -62,28 +62,3 @@ and connect to yamcs on localhost port 8090, using File -> Connect to Yamcs
 #### Setup the IDE
 You can continue by importing Yamcs in the IntelliJ IDE following instructions on this page:
 [Setup-Yamcs-in-IDE](https://github.com/yamcs/yamcs/wiki/Setup-Yamcs-in-IDE--(IntelliJ))
-
-#### Run Yamcs-Studio
-
-Prerequisite: Java 8
-
-Assuming you have downloaded and unzipped the yamcs studio from 
-https://github.com/yamcs/yamcs-studio/releases
-
-1. Run yamcs-studio
-
-    ./Yamcs\ Studio
-
-2. Select as workspace a new non-existing directory 
-
-3. Delete the default created project CSS
-
-4. Select File->Import, then General -> Existing Projects into Workspace and then select the directory from git yamcs-simulation/yamcs-studio-workspace
-
-5. Select the two projects BOY Examples and Simulator for import.
-
-6. Edit preferences -> Yamcs Server
-select hostname = the hostname or IP of the server running the yamcs server if different than localhost. 
-
-7. Double click Simulator-> TMPara -> FlightData.opi
-The displays should be open and show data.
