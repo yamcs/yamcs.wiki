@@ -13,35 +13,6 @@ If you have problems following the procedure below, see [[Known problems and Sol
 
 > sudo apt-get install maven
 
------------------------------------------------------------------
-#### Optional: install tokyocabinet database
-(RocksDB is now the default Yamcs database engine)
-
-* install tokyocabinets; On Ubuntu:
-
-> sudo apt-get install libtokyocabinet-dev
-
-* install java bindings for tokyocabinet; on Ubuntu:
-
-> wget http://fallabs.com/tokyocabinet/javapkg/tokyocabinet-java-1.24.tar.gz
-
-> tar xzvf tokyocabinet-java-1.24.tar.gz
-
-> cd tokyocabinet-java-1.24
-
-adapt accordingly to your java 8 installation:
-> export JAVA_HOME=/usr/lib/jvm/java-8-oracle/
-
-make sure you have the gcc compiler installed (apt-get-install gcc)
-
-> ./configure
-
-> make
-
-> sudo make install
-
-
------------------------------------------------------------------
 
 #### Download and compile Yamcs
 1. clone the repository:
