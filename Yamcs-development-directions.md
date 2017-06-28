@@ -1,10 +1,11 @@
 ### Main development directions
 
-1. Integration with CSS BOY for basic monitoring and commanding (and removal of dependencies of non open-source tools such as USS and MCSTools)
+1. Integration with CSS BOY for basic monitoring and commanding (and removal of dependencies of non open-source tools such as USS and MCSTools). 
   - <del>integration basic TM</del> (done)
   - <del>integration for TC</del> (done)
-  - integration for replays
-  - integration for events
+  - <del>integration for replays</del>(done)
+  - <del>integration for events</del>(done)
+This is now called Yamcs Studio.
 
 4. Trend analysis, failure detection and all kind of goodies.
 
