@@ -27,4 +27,4 @@
 #### Misc:
 - improve that yamcs-web USS clone and make it work also for OPIs
 - make the manual beginner-friendly
-- on another note, I'm often bugged that I have to open each client separately. Maybe there's some things that can be done there, without losing any of the current flexibility.
+
