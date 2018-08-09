@@ -4,24 +4,25 @@
 * Maven
 * yarn
 
-#### Compile Yamcs
+#### Build
 
 Build Java jars:
 
     mvn clean install -DskipTests
 
-#### Build web interface
+Build web interface
 
     cd yamcs-web
     yarn install
     yarn build
     cd ..
 
-There is a script called make-live-devel.sh that creates a directory "live" where yamcs can be run:
+#### Run sample configuration
+The root folder contains a script `make-live-devel.sh`. This script creates a directory `live` that mimics the structure of a package installation but where jars and web files are symlinks to the previously built code:
 
-    sh make-live-devel.sh --yss
+    ./make-live-devel.sh --yss
 
-#### Run the simulator
+#### Run the sample simulator
     cd live
     bin/simulator.sh
 
@@ -30,8 +31,7 @@ In another terminal:
 
 1. `cd live`
 
-2. Yamcs needs to have write access to /storage directory. If you want to use a different directory, change it in these two files:
- - etc/yamcs.yaml
+2. Yamcs needs to have write access to /storage directory. If you want to use a different directory, change it in `etc/yamcs.yaml`
 
 3. `bin/yamcs-server.sh`
 
