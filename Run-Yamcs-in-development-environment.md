@@ -1,5 +1,3 @@
-If you have problems following the procedure below, see [[Known problems and Solutions]].
-
 #### Prerequisites:
 
 * JDK v8
