@@ -1,10 +1,10 @@
-#### Prerequisites:
+### Prerequisites:
 
 * JDK v8
 * Maven
 * yarn
 
-#### Build
+### Build
 
 Build Java jars:
 
@@ -17,28 +17,21 @@ Build web interface
     yarn build
     cd ..
 
-#### Run sample configuration
+### Prepare sample configuration
 The root folder contains a script `make-live-devel.sh`. This script creates a directory `live` that mimics the structure of a package installation but where jars and web files are symlinks to the previously built code:
 
     ./make-live-devel.sh --yss
 
-#### Run the sample simulator
+By default this configuration will store data to `/storage/yamcs-data`. Ensure this folder exists and that you can write to it. You can choose a different location by changing the location in `etc/yamcs.yaml`.
+
+### Run the sample simulator
     cd live
     bin/simulator.sh
 
-#### Run Yamcs
+### Run Yamcs
 In another terminal:
 
-1. `cd live`
+    cd live
+    bin/yamcs-server.sh
 
-2. Yamcs needs to have write access to /storage directory. If you want to use a different directory, change it in `etc/yamcs.yaml`
-
-3. `bin/yamcs-server.sh`
-
-You should get something like:
-
-    YamcsServer Server running... press ctrl-c to stop
-
-If you built the web files you can now also visit:
-
-    http://localhost:8090
+When you see `Server running... press ctrl-c to stop` your server is fully started. If you built the web files you can now also visit the built-in web interface by navigating to `http://localhost:8090`.
